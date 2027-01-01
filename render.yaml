@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: doble-translate-pro-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: ASR_MODEL
+        value: tiny
+      - key: ASR_DEVICE
+        value: cpu
+      - key: ASR_COMPUTE_TYPE
+        value: int8
+      - key: MAX_UPLOAD_BYTES
+        value: "524288000"
