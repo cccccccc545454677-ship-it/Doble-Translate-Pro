@@ -34,6 +34,22 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+@app.get("/")
+def root():
+    return {
+        "service": "Doble Translate Pro API",
+        "status": "live",
+        "health": "/health",
+        "api_docs": "/docs",
+        "available_endpoints": [
+            "POST /api/jobs",
+            "POST /api/jobs/{job_id}/transcribe",
+            "GET /api/jobs/{job_id}",
+            "GET /api/jobs/{job_id}/transcript",
+        ],
+    }
+
+
 jobs: dict[str, dict] = {}
 job_files: dict[str, Path] = {}
 transcripts: dict[str, dict] = {}
