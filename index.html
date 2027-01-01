@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>دوبله و ترجمه حرفه‌ای</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand-mark">DT</div>
+      <div><h1>دوبله و ترجمه حرفه‌ای</h1><p>ترجمه و دوبله ویدیو در یک محیط ساده</p></div>
+      <span class="badge">نسخه آزمایشی</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">استودیوی ویدیویی</p>
+      <h2>ویدیوت را برای ترجمه آماده کن</h2>
+      <p>ویدیو را انتخاب کن، زبان‌ها را مشخص کن و پیش‌نمایش را ببین.</p>
+    </section>
+
+    <section class="panel">
+      <label class="upload" for="videoFile">
+        <span class="upload-icon">＋</span>
+        <strong>انتخاب ویدیو</strong>
+        <small>MP4، MOV یا MKV (پیش‌نمایش وابسته به پشتیبانی مرورگر است)</small>
+        <input id="videoFile" type="file" accept="video/*">
+      </label>
+      <div id="fileInfo" class="file-info">هنوز ویدیویی انتخاب نشده است.</div>
+      <video id="preview" controls hidden></video>
+    </section>
+
+    <section class="panel settings">
+      <h3>تنظیم زبان‌ها</h3>
+      <div class="fields">
+        <label>زبان اصلی
+          <select id="sourceLang">
+            <option value="auto">تشخیص خودکار</option>
+            <option value="en">انگلیسی</option><option value="fa">فارسی</option>
+            <option value="ar">عربی</option><option value="tr">ترکی</option>
+            <option value="de">آلمانی</option><option value="fr">فرانسوی</option>
+            <option value="es">اسپانیایی</option><option value="ru">روسی</option>
+            <option value="zh">چینی</option><option value="ja">ژاپنی</option>
+          </select>
+        </label>
+        <label>زبان دوبله
+          <select id="targetLang">
+            <option value="fa">فارسی</option><option value="en">انگلیسی</option>
+            <option value="ar">عربی</option><option value="tr">ترکی</option>
+            <option value="de">آلمانی</option><option value="fr">فرانسوی</option>
+            <option value="es">اسپانیایی</option><option value="ru">روسی</option>
+            <option value="zh">چینی</option><option value="ja">ژاپنی</option>
+          </select>
+        </label>
+      </div>
+      <button id="startBtn" class="primary" disabled>آماده‌سازی پروژه</button>
+      <p id="status" class="status" role="status">برای شروع، ابتدا یک ویدیو انتخاب کن.</p>
+    </section>
+
+    <section class="note">
+      <strong>توجه:</strong> این نسخه فقط نمونه اولیه رابط کاربری است. هنوز تشخیص گفتار، ترجمه، ساخت صدای دوبله و خروجی ویدیوی دوبله‌شده فعال نیست.
+    </section>
+    <footer>دوبله و ترجمه حرفه‌ای · نسخه آزمایشی</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
